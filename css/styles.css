@@ -1,0 +1,58 @@
+body{
+    background-color: #323643;
+    font-family: arial;
+    font-size: 1.25rem;
+    color: #93deff; 
+}
+link{
+    color: #93deff;
+}
+:visited{
+    color: #93deff;
+}
+:hover{
+    color: #93deff;
+}
+.profilePic{
+    border-radius: 50%;
+    height: 400px;
+    width: 400px;
+}
+.profileAlignment{
+    padding-left: 20%;
+    padding-right: 20%;
+}
+.centerTable{
+    margin-left: auto;
+    margin-right: auto;
+}
+.linkcells{
+    padding: 10px;
+}
+.infoAlignment{
+    margin-left: auto;
+    margin-right: auto;
+}
+.headOneAlign{
+    text-align: center;
+}
+.cavanSully{
+    padding-left: 10%;
+}
+.cavanSullivan{
+    color: #f7f7f7;
+}
+.cavanSoccer{
+    list-style-type: upper-roman;
+}
+.oLevelTwo{
+    list-style-type: lower-roman;
+}
+.businessList{
+    Height: 300px;
+    width: 300px;
+    border-radius: 100px;
+}
+.uListType{
+    list-style-type: none;
+}
